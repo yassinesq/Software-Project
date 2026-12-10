@@ -47,7 +47,7 @@ yallah-nsafro/
 └── CODE_GUIDE.md        read this: every class explained in simple English
 ```
 
-6 packages, 56 classes (+ 4 test classes, 22 tests).
+6 packages.
 
 New: `POST /api/plan` runs the full Java planning flow of the class diagram
 (TravelerInterface → SearchEngine → ItineraryPlanner → BudgetCalculator) and
