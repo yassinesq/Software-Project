@@ -94,14 +94,6 @@ answers the itinerary + budget as JSON.
   (distance and route type, calibrated to typical November 2026 round-trip economy fares), not live prices.
   To rebuild them: `python3 tools/build_db.py src/main/resources/static/js/data.js data/db.json` (accounts are kept).
 
-## Live prices (optional)
-
-Copy `.env.example` to `.env` and paste your keys:
-
-- `DUFFEL_ACCESS_TOKEN` — free test token from https://duffel.com
-- `LITEAPI_API_KEY` — free sandbox key from https://liteapi.travel
-
-Restart with `mvn spring-boot:run`. Never commit `.env`.
 
 ## API
 
