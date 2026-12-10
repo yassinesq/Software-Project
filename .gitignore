@@ -1,14 +1,11 @@
-# API keys — never commit
+
 .env
 
-# Build output
 target/
 *.class
 
-# Temporary database file written while saving
 data/*.tmp
 
-# Editors
 .idea/
 *.iml
 .vscode/
